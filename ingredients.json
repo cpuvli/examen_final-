@@ -1,0 +1,20 @@
+{
+    "Recipes": [
+        {
+            "name": "Tomato Pasta",
+            "ingredients": ["flour", "eggs", "tomato", "basil"]
+        },
+        {
+            "name": "Schnitzel and potatoes",
+            "ingredients": ["meat", "breadcrumbs", "egg", "potatoes", "rosemary", "oil", "salt"]
+        },
+        {
+            "name": "Tiramisù",
+            "ingredients": ["mascarpone", "eggs", "sugar", "ladyfingers", "coffe", "cocoa", "cream", "marsala"]
+        }
+    ],
+    "WrongIngredients": [
+        "chocolate", "almond", "kiwi", "tuna", "honey", "yogurt", "lentils", "banana", "eggplant", "strawberry"
+    ],
+    "HallOfFame": []
+}
